@@ -159,13 +159,13 @@ export const solutions: Solution[] = [
     href: "https://sites.cuidadosmeus.com.br/tagarela/landing",
   },
   {
-    slug: "messatia-lenita",
-    name: "Messatia Lenita",
+    slug: "mural-da-saudade",
+    name: "Mural da Saudade",
     tag: "Livro de condolências digital",
     blurb:
       "Livro de condolências digital para capelas: visitantes escaneiam um QR code, escrevem uma mensagem e ela aparece na TV do velório, com moderação da família.",
-    image: "/solutions/messatialenita.webp",
-    imageAlt: "Página da Messatia Lenita apresentando o livro de condolências digital para capelas",
+    image: "/solutions/mural-da-saudade.png",
+    imageAlt: "Página do Mural da Saudade apresentando o livro de condolências digital para capelas",
     href: "https://sites.cuidadosmeus.com.br/messatialenita",
   },
   {
