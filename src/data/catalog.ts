@@ -129,6 +129,16 @@ export type Solution =Project & { href: string };
 
 export const solutions: Solution[] = [
   {
+    slug: "tagarela",
+    name: "Tagarela",
+    tag: "Comunicação acessível",
+    blurb:
+      "Comunicação por pictogramas com voz, acessível no celular e com plano gratuito, para incluir quem precisa se expressar de outras formas.",
+    image: "/solutions/tagarela.webp",
+    imageAlt: "Página do Tagarela, aplicativo de comunicação por pictogramas",
+    href: "https://sites.cuidadosmeus.com.br/tagarela/landing",
+  },
+  {
     slug: "vitrinou",
     name: "Vitrinou!",
     tag: "Loja virtual",
@@ -149,16 +159,6 @@ export const solutions: Solution[] = [
     href: "https://sites.cuidadosmeus.com.br/custommylanding/",
   },
   {
-    slug: "tagarela",
-    name: "Tagarela",
-    tag: "Comunicação acessível",
-    blurb:
-      "Comunicação por pictogramas com voz, acessível no celular e com plano gratuito, para incluir quem precisa se expressar de outras formas.",
-    image: "/solutions/tagarela.webp",
-    imageAlt: "Página do Tagarela, aplicativo de comunicação por pictogramas",
-    href: "https://sites.cuidadosmeus.com.br/tagarela/landing",
-  },
-  {
     slug: "mural-da-saudade",
     name: "Mural da Saudade",
     tag: "Livro de condolências digital",
@@ -167,6 +167,16 @@ export const solutions: Solution[] = [
     image: "/solutions/mural-da-saudade.png",
     imageAlt: "Página do Mural da Saudade apresentando o livro de condolências digital para capelas",
     href: "https://sites.cuidadosmeus.com.br/messatialenita",
+  },
+  {
+    slug: "casas-de-repouso",
+    name: "Sites para casas de repouso",
+    tag: "Site para ILPIs",
+    blurb:
+      "Site pronto para casas de repouso e ILPIs, com WhatsApp e painel fácil de atualizar, para a família encontrar a casa no Google e entrar em contato. Teste grátis por 7 dias.",
+    image: "/solutions/casas-de-repouso.webp",
+    imageAlt: "Casal de idosos sentado em um banco à beira de um lago, imagem do site para casas de repouso",
+    href: "https://sites.cuidadosmeus.com.br/ilpis/",
   },
   {
     slug: "spro360",
